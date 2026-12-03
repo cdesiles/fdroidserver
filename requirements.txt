@@ -49,7 +49,7 @@ defusedxml==0.7.1
     # via fdroidserver
 executing==2.3.0
     # via stack-data
-fdroidserver==2.4.5
+fdroidserver==2.4.6
     # via -r requirements.in
 gitdb==4.0.12
     # via gitpython
