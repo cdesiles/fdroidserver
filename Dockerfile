@@ -5,7 +5,7 @@
 # matplotlib/scipy/ipython, apksigner on a desktop JRE (GTK, Mesa). Instead:
 # fdroidserver from PyPI, pinned by requirements.txt; Debian's apksigner jars;
 # a Java runtime cut down by jlink to what keytool, jarsigner and apksigner use.
-FROM docker.io/library/debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2 AS build
+FROM docker.io/library/debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS build
 WORKDIR /tmp/debs
 RUN apt-get update \
  && apt-get install -y --no-install-recommends binutils openjdk-21-jdk-headless python3 python3-venv \
@@ -27,7 +27,7 @@ RUN python3 -m venv /opt/fdroidserver \
  && ./pip check \
  && ./pip uninstall --yes babel setuptools pip
 
-FROM docker.io/library/debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2
+FROM docker.io/library/debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 RUN apt-get update \
  && apt-get install -y --no-install-recommends busybox python3 \
  && rm -rf /var/lib/apt/lists/*
