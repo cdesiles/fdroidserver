@@ -23,7 +23,7 @@ asn1crypto==1.5.1
     #   oscrypto
 asttokens==3.0.2
     # via stack-data
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via paramiko
 certifi==2026.11.20
     # via requests
@@ -39,7 +39,7 @@ clint==0.5.1
     # via fdroidserver
 colorama==0.4.6
     # via androguard
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   androguard
     #   paramiko
@@ -55,13 +55,13 @@ gitdb==4.0.12
     # via gitpython
 gitpython==3.2.1
     # via fdroidserver
-idna==3.20
+idna==3.21
     # via requests
 invoke==3.0.3
     # via paramiko
 ipython==9.19.1
     # via androguard
-ipython-pygments-lexers==1.1.1
+ipython-pygments-lexers==1.2.0
     # via ipython
 jedi==0.20.1
     # via ipython
@@ -138,7 +138,7 @@ sdkmanager==0.7.2
     # via fdroidserver
 smmap==5.0.3
     # via gitdb
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
     # via
     #   alembic
     #   dataset
@@ -154,7 +154,7 @@ typing-extensions==4.16.0
     #   sqlalchemy
 urllib3==2.8.0
     # via requests
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via prompt-toolkit
 yamllint==1.38.0
     # via fdroidserver
