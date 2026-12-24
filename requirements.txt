@@ -12,7 +12,7 @@ apache-libcloud==3.9.1
     # via fdroidserver
 apkinspector==1.4.0
     # via androguard
-argcomplete==3.9.1
+argcomplete==3.9.3
     # via sdkmanager
 args==0.1.0
     # via clint
@@ -93,7 +93,7 @@ pexpect==4.9.0
     # via ipython
 pillow==13.0.0
     # via fdroidserver
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via fdroidserver
 prompt-toolkit==3.0.53
     # via ipython
@@ -116,16 +116,16 @@ pygments==2.21.0
     #   ipython-pygments-lexers
 pynacl==1.6.2
     # via paramiko
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via pydot
 python-vagrant==1.0.0
     # via fdroidserver
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   androguard
     #   fdroidserver
     #   yamllint
-qrcode==8.2
+qrcode==8.3.1
     # via fdroidserver
 requests==2.34.2
     # via
@@ -152,7 +152,7 @@ typing-extensions==4.16.0
     # via
     #   alembic
     #   sqlalchemy
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 wcwidth==0.9.6
     # via prompt-toolkit
