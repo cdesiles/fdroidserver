@@ -103,13 +103,13 @@ ptyprocess==0.7.0
     # via pexpect
 pure-eval==0.2.4
     # via stack-data
-puremagic==2.3.0
+puremagic==2.3.1
     # via fdroidserver
 pycparser==3.12
     # via cffi
 pydot==4.0.1
     # via androguard
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   androguard
     #   ipython
